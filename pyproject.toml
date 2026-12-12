@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "exam-rooms"
+version = "0.1.0"
+description = "Find free rooms to study in during UBC Okanagan final exams"
+requires-python = ">=3.10"
+dependencies = ["requests", "beautifulsoup4"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+exam-rooms = "exam_rooms.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.setuptools.package-data]
+exam_rooms = ["charts_template.html"]
