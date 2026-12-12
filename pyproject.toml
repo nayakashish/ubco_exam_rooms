@@ -7,10 +7,10 @@ name = "exam-rooms"
 version = "0.1.0"
 description = "Find free rooms to study in during UBC Okanagan final exams"
 requires-python = ">=3.10"
-dependencies = ["requests", "beautifulsoup4"]
+dependencies = ["requests", "beautifulsoup4", "fastapi", "uvicorn", "matplotlib"]
 
 [project.optional-dependencies]
-dev = ["pytest"]
+dev = ["pytest", "httpx"]
 
 [project.scripts]
 exam-rooms = "exam_rooms.cli:main"
@@ -22,4 +22,4 @@ where = ["src"]
 testpaths = ["tests"]
 
 [tool.setuptools.package-data]
-exam_rooms = ["charts_template.html"]
+exam_rooms = ["static/*"]

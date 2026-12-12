@@ -56,6 +56,10 @@ class Schedule:
     def rooms(self) -> list[str]:
         return list(self.bookings)
 
+    @property
+    def study_rooms(self) -> set[str]:
+        return set(self.rooms) - NOT_STUDY_ROOMS
+
     def bookings_on(self, room: str, day: date) -> list[Booking]:
         return [b for b in self.bookings[room] if b.start.date() == day]
 
