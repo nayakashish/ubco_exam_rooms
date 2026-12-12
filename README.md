@@ -12,7 +12,25 @@ source .venv/bin/activate
 pip install -e '.[dev]'
 ```
 
-## Use
+## The page
+
+```sh
+exam-rooms serve
+```
+
+This runs a small FastAPI server and prints the address, normally <http://localhost:8000>. Open it yourself; nothing opens on its own.
+
+- Pick a day, an arrival time, how long you need, and a building.
+- Each room shows when you have to leave, and another room to try if it is locked.
+- "Use this room" keeps a leave-by countdown at the top. It counts your own exams too, and can swap rooms if you find it locked.
+- "My exams" finds a room before your exam, or a room to write an online exam in.
+- Star the rooms you like and hide the ones that are locked. Choices stay in your browser.
+
+**On a phone:** send yourself `charts/rooms.html`. It is the same page with the schedule built in, and needs no
+server. Open it in your phone's browser, since a file preview may not run it. On a shared network, `exam-rooms serve --host 0.0.0.0` also lets other devices reach your laptop,
+but campus Wi-Fi may block that.
+
+## The command line
 
 ```sh
 exam-rooms                          # asks for a day and time
@@ -20,11 +38,14 @@ exam-rooms free                     # free right now
 exam-rooms free mon 2:45pm          # free at a day and time
 exam-rooms free "dec 15" 2:30pm --for 2 --building LIB
 exam-rooms room LIB 305             # one room, every exam day
-exam-rooms charts --open            # timelines for all rooms and days
-exam-rooms update                   # download the latest schedule, rebuild charts
+exam-rooms charts                   # write the images and the offline page, and say where
+exam-rooms update                   # download the latest schedule, then do the same
 ```
 
-The charts are one file, `charts/rooms.html`. It works offline, so you can send it to your phone.
+## The image charts
+
+`charts/overview.png` counts the rooms you can use for an hour or more at each time.
+`charts/2026-12-14.png` and the others show every room for one day.
 
 ## How free time is worked out
 
@@ -32,7 +53,7 @@ The charts are one file, `charts/rooms.html`. It works offline, so you can send 
 - A room stops counting as free 20 minutes before an exam. Change this with
   `--buffer`, which goes before the command: `exam-rooms --buffer 10 free`.
 - The day runs from 8 AM to 10 PM.
-- Online exams are ignored. The gym is in the charts but not in the `free` list.
+- Online exams are ignored. The gym is only in the daily images.
 
 ## Limits
 
@@ -44,4 +65,5 @@ The charts are one file, `charts/rooms.html`. It works offline, so you can send 
 
 ```sh
 pytest
+node --test tests/logic.test.js    # the page's search logic, needs Node
 ```
