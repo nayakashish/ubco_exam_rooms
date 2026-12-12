@@ -1,0 +1,2382 @@
+{
+ "source": "https://students.ok.ubc.ca/courses-money-enrolment/exams/exam-schedule/",
+ "fetched_at": "2026-12-12T11:23",
+ "title": "2026 Winter Term 1 Final Exams",
+ "exams": [
+  {
+   "course": "ANTH_O 100.001",
+   "start": "2026-12-14T19:00",
+   "room": "ONLINE EXAM"
+  },
+  {
+   "course": "ANTH_O 100.002",
+   "start": "2026-12-22T08:30",
+   "room": "FIP 204"
+  },
+  {
+   "course": "ANTH_O 170.001",
+   "start": "2026-12-18T19:00",
+   "room": "ONLINE EXAM"
+  },
+  {
+   "course": "ANTH_O 210.001",
+   "start": "2026-12-21T08:30",
+   "room": "EME 2202"
+  },
+  {
+   "course": "ANTH_O 212.001",
+   "start": "2026-12-12T08:30",
+   "room": "ART 366"
+  },
+  {
+   "course": "APSC_O 169.201",
+   "start": "2026-12-14T12:00",
+   "room": "GYM"
+  },
+  {
+   "course": "APSC_O 169.202",
+   "start": "2026-12-14T12:00",
+   "room": "GYM"
+  },
+  {
+   "course": "APSC_O 172.101",
+   "start": "2026-12-13T15:30",
+   "room": "GYM"
+  },
+  {
+   "course": "APSC_O 172.102",
+   "start": "2026-12-13T15:30",
+   "room": "GYM"
+  },
+  {
+   "course": "APSC_O 176.101",
+   "start": "2026-12-18T19:00",
+   "room": "FIP 204"
+  },
+  {
+   "course": "APSC_O 176.102",
+   "start": "2026-12-18T19:00",
+   "room": "LIB 317"
+  },
+  {
+   "course": "APSC_O 176.103",
+   "start": "2026-12-18T19:00",
+   "room": "COM 201"
+  },
+  {
+   "course": "APSC_O 176.104",
+   "start": "2026-12-18T19:00",
+   "room": "ASC 140"
+  },
+  {
+   "course": "APSC_O 176.105",
+   "start": "2026-12-18T19:00",
+   "room": "COM 201"
+  },
+  {
+   "course": "APSC_O 176.106",
+   "start": "2026-12-18T19:00",
+   "room": "EME 0050"
+  },
+  {
+   "course": "APSC_O 176.107",
+   "start": "2026-12-18T19:00",
+   "room": "EME 0050"
+  },
+  {
+   "course": "APSC_O 176.108",
+   "start": "2026-12-18T19:00",
+   "room": "LIB 317"
+  },
+  {
+   "course": "APSC_O 176.109",
+   "start": "2026-12-18T19:00",
+   "room": "FIP 204"
+  },
+  {
+   "course": "APSC_O 176.110",
+   "start": "2026-12-18T19:00",
+   "room": "ASC 140"
+  },
+  {
+   "course": "APSC_O 176.111",
+   "start": "2026-12-18T19:00",
+   "room": "FIP 204"
+  },
+  {
+   "course": "APSC_O 176.112",
+   "start": "2026-12-18T19:00",
+   "room": "ASC 140"
+  },
+  {
+   "course": "APSC_O 176.113",
+   "start": "2026-12-18T19:00",
+   "room": "COM 201"
+  },
+  {
+   "course": "APSC_O 179.101",
+   "start": "2026-12-16T15:30",
+   "room": "GYM"
+  },
+  {
+   "course": "APSC_O 179.102",
+   "start": "2026-12-16T15:30",
+   "room": "GYM"
+  },
+  {
+   "course": "APSC_O 180.201",
+   "start": "2026-12-15T15:30",
+   "room": "GYM"
+  },
+  {
+   "course": "APSC_O 180.202",
+   "start": "2026-12-15T15:30",
+   "room": "GYM"
+  },
+  {
+   "course": "APSC_O 182.101",
+   "start": "2026-12-21T19:00",
+   "room": "GYM"
+  },
+  {
+   "course": "APSC_O 182.102",
+   "start": "2026-12-21T19:00",
+   "room": "GYM"
+  },
+  {
+   "course": "APSC_O 246.101",
+   "start": "2026-12-14T15:30",
+   "room": "GYM"
+  },
+  {
+   "course": "APSC_O 246.102",
+   "start": "2026-12-14T15:30",
+   "room": "GYM"
+  },
+  {
+   "course": "APSC_O 248.101",
+   "start": "2026-12-19T19:00",
+   "room": "GYM"
+  },
+  {
+   "course": "APSC_O 248.102",
+   "start": "2026-12-19T19:00",
+   "room": "GYM"
+  },
+  {
+   "course": "APSC_O 252.101",
+   "start": "2026-12-18T12:00",
+   "room": "GYM"
+  },
+  {
+   "course": "APSC_O 252.102",
+   "start": "2026-12-18T12:00",
+   "room": "GYM"
+  },
+  {
+   "course": "APSC_O 254.201",
+   "start": "2026-12-12T08:30",
+   "room": "GYM"
+  },
+  {
+   "course": "APSC_O 254.201",
+   "start": "2026-12-12T08:30",
+   "room": "GYM"
+  },
+  {
+   "course": "APSC_O 254.202",
+   "start": "2026-12-12T08:30",
+   "room": "GYM"
+  },
+  {
+   "course": "APSC_O 256.101",
+   "start": "2026-12-16T08:30",
+   "room": "GYM"
+  },
+  {
+   "course": "APSC_O 256.102",
+   "start": "2026-12-16T08:30",
+   "room": "GYM"
+  },
+  {
+   "course": "APSC_O 259.201",
+   "start": "2026-12-21T08:30",
+   "room": "GYM"
+  },
+  {
+   "course": "APSC_O 259.202",
+   "start": "2026-12-21T08:30",
+   "room": "GYM"
+  },
+  {
+   "course": "APSC_O 501.001",
+   "start": "2026-12-12T12:00",
+   "room": "ART 376"
+  },
+  {
+   "course": "APSC_O 509.001",
+   "start": "2026-12-12T19:00",
+   "room": "GYM"
+  },
+  {
+   "course": "ARTH_O 101.001",
+   "start": "2026-12-18T12:00",
+   "room": "EME 0050"
+  },
+  {
+   "course": "ARTH_O 160.A_001",
+   "start": "2026-12-17T08:30",
+   "room": "EME 2141"
+  },
+  {
+   "course": "ARTH_O 203.001",
+   "start": "2026-12-18T19:00",
+   "room": "EME 2141"
+  },
+  {
+   "course": "ARTH_O 380.001",
+   "start": "2026-12-21T08:30",
+   "room": "EME 2111"
+  },
+  {
+   "course": "ARTH_O 390.001",
+   "start": "2026-12-14T08:30",
+   "room": "ASC 130"
+  },
+  {
+   "course": "ASTR_O 122.001",
+   "start": "2026-12-16T08:30",
+   "room": "ASC 140"
+  },
+  {
+   "course": "ASTR_O 210.001",
+   "start": "2026-12-15T15:30",
+   "room": "EME 1202"
+  },
+  {
+   "course": "BIOC_O 211.001",
+   "start": "2026-12-14T12:00",
+   "room": "EME 0050"
+  },
+  {
+   "course": "BIOC_O 304.001",
+   "start": "2026-12-15T08:30",
+   "room": "COM 201"
+  },
+  {
+   "course": "BIOC_O 403.101",
+   "start": "2026-12-22T12:00",
+   "room": "EME 2202"
+  },
+  {
+   "course": "BIOC_O 410.001",
+   "start": "2026-12-20T12:00",
+   "room": "ART 366"
+  },
+  {
+   "course": "BIOL_O 116.001",
+   "start": "2026-12-22T12:00",
+   "room": "GYM"
+  },
+  {
+   "course": "BIOL_O 116.002",
+   "start": "2026-12-22T12:00",
+   "room": "GYM"
+  },
+  {
+   "course": "BIOL_O 131.001",
+   "start": "2026-12-12T12:00",
+   "room": "GYM"
+  },
+  {
+   "course": "BIOL_O 201.001",
+   "start": "2026-12-12T12:00",
+   "room": "GYM"
+  },
+  {
+   "course": "BIOL_O 202.001",
+   "start": "2026-12-19T15:30",
+   "room": "GYM"
+  },
+  {
+   "course": "BIOL_O 205.001",
+   "start": "2026-12-16T08:30",
+   "room": "LIB 305"
+  },
+  {
+   "course": "BIOL_O 228.001",
+   "start": "2026-12-17T12:00",
+   "room": "COM 201"
+  },
+  {
+   "course": "BIOL_O 265.001",
+   "start": "2026-12-17T15:30",
+   "room": "GYM"
+  },
+  {
+   "course": "BIOL_O 301.101",
+   "start": "2026-12-18T08:30",
+   "room": "ART 114"
+  },
+  {
+   "course": "BIOL_O 306.001",
+   "start": "2026-12-14T12:00",
+   "room": "EME 1121"
+  },
+  {
+   "course": "BIOL_O 308.001",
+   "start": "2026-12-12T19:00",
+   "room": "EME 1101"
+  },
+  {
+   "course": "BIOL_O 312.002",
+   "start": "2026-12-19T08:30",
+   "room": "ASC 140"
+  },
+  {
+   "course": "BIOL_O 314.001",
+   "start": "2026-12-17T08:30",
+   "room": "FIP 204"
+  },
+  {
+   "course": "BIOL_O 341.001",
+   "start": "2026-12-15T15:30",
+   "room": "ASC 140"
+  },
+  {
+   "course": "BIOL_O 354.001",
+   "start": "2026-12-13T15:30",
+   "room": "ASC 140"
+  },
+  {
+   "course": "BIOL_O 357.001",
+   "start": "2026-12-17T08:30",
+   "room": "EME 1202"
+  },
+  {
+   "course": "BIOL_O 358.001",
+   "start": "2026-12-19T12:00",
+   "room": "EME 2181"
+  },
+  {
+   "course": "BIOL_O 366.001",
+   "start": "2026-12-18T12:00",
+   "room": "COM 201"
+  },
+  {
+   "course": "BIOL_O 380.001",
+   "start": "2026-12-16T12:00",
+   "room": "ART 376"
+  },
+  {
+   "course": "BIOL_O 413.001",
+   "start": "2026-12-21T15:30",
+   "room": "ART 214"
+  },
+  {
+   "course": "BIOL_O 423.001",
+   "start": "2026-12-12T15:30",
+   "room": "EME 1121"
+  },
+  {
+   "course": "BIOL_O 424.001",
+   "start": "2026-12-14T12:00",
+   "room": "LIB 317"
+  },
+  {
+   "course": "CHEM_O 121.001",
+   "start": "2026-12-21T12:00",
+   "room": "GYM"
+  },
+  {
+   "course": "CHEM_O 121.001",
+   "start": "2026-12-21T12:00",
+   "room": "ART 366"
+  },
+  {
+   "course": "CHEM_O 121.002",
+   "start": "2026-12-21T12:00",
+   "room": "GYM"
+  },
+  {
+   "course": "CHEM_O 203.001",
+   "start": "2026-12-21T12:00",
+   "room": "ASC 140"
+  },
+  {
+   "course": "CHEM_O 211.001",
+   "start": "2026-12-14T12:00",
+   "room": "EME 0050"
+  },
+  {
+   "course": "CHEM_O 213.001",
+   "start": "2026-12-21T08:30",
+   "room": "COM 201"
+  },
+  {
+   "course": "CHEM_O 220.001",
+   "start": "2026-12-18T15:30",
+   "room": "ASC 130"
+  },
+  {
+   "course": "CHEM_O 301.001",
+   "start": "2026-12-16T19:00",
+   "room": "EME 2181"
+  },
+  {
+   "course": "CHEM_O 304.001",
+   "start": "2026-12-12T12:00",
+   "room": "EME 1202"
+  },
+  {
+   "course": "CHEM_O 305.001",
+   "start": "2026-12-21T19:00",
+   "room": "FIP 121"
+  },
+  {
+   "course": "CHEM_O 330.001",
+   "start": "2026-12-21T12:00",
+   "room": "EME 2141"
+  },
+  {
+   "course": "CHEM_O 337.101",
+   "start": "2026-12-16T15:30",
+   "room": "ART 214"
+  },
+  {
+   "course": "CHEM_O 403.101",
+   "start": "2026-12-22T12:00",
+   "room": "EME 2202"
+  },
+  {
+   "course": "CMPE_O 201.001",
+   "start": "2026-12-19T12:00",
+   "room": "LIB 306"
+  },
+  {
+   "course": "CMPE_O 386.001",
+   "start": "2026-12-20T12:00",
+   "room": "EME 0050"
+  },
+  {
+   "course": "CMPE_O 410.001",
+   "start": "2026-12-21T08:30",
+   "room": "EME 1121"
+  },
+  {
+   "course": "CMPE_O 465.001",
+   "start": "2026-12-12T15:30",
+   "room": "EME 2181"
+  },
+  {
+   "course": "CMPE_O 485.001",
+   "start": "2026-12-21T19:00",
+   "room": "EME 1202"
+  },
+  {
+   "course": "COMM_O 101.001",
+   "start": "2026-12-19T08:30",
+   "room": "GYM"
+  },
+  {
+   "course": "COMM_O 101.002",
+   "start": "2026-12-19T08:30",
+   "room": "GYM"
+  },
+  {
+   "course": "COMM_O 101.003",
+   "start": "2026-12-19T08:30",
+   "room": "GYM"
+  },
+  {
+   "course": "COMM_O 101.004",
+   "start": "2026-12-19T08:30",
+   "room": "GYM"
+  },
+  {
+   "course": "COMM_O 101.005",
+   "start": "2026-12-19T08:30",
+   "room": "GYM"
+  },
+  {
+   "course": "COMM_O 105.001",
+   "start": "2026-12-16T08:30",
+   "room": "FIP 204"
+  },
+  {
+   "course": "COMM_O 190.001",
+   "start": "2026-12-15T08:30",
+   "room": "FIP 204"
+  },
+  {
+   "course": "COMM_O 190.002",
+   "start": "2026-12-15T08:30",
+   "room": "LIB 305"
+  },
+  {
+   "course": "COMM_O 192.001",
+   "start": "2026-12-13T12:00",
+   "room": "GYM"
+  },
+  {
+   "course": "COMM_O 192.002",
+   "start": "2026-12-13T12:00",
+   "room": "GYM"
+  },
+  {
+   "course": "COMM_O 192.003",
+   "start": "2026-12-13T12:00",
+   "room": "GYM"
+  },
+  {
+   "course": "COMM_O 192.004",
+   "start": "2026-12-13T12:00",
+   "room": "GYM"
+  },
+  {
+   "course": "COMM_O 203.001",
+   "start": "2026-12-13T12:00",
+   "room": "ART 366"
+  },
+  {
+   "course": "COMM_O 204.001",
+   "start": "2026-12-21T19:00",
+   "room": "EME 0050"
+  },
+  {
+   "course": "COMM_O 205.001",
+   "start": "2026-12-16T19:00",
+   "room": "ASC 140"
+  },
+  {
+   "course": "COMM_O 205.002",
+   "start": "2026-12-16T19:00",
+   "room": "ASC 140"
+  },
+  {
+   "course": "COMM_O 293.001",
+   "start": "2026-12-20T12:00",
+   "room": "ASC 140"
+  },
+  {
+   "course": "COMM_O 293.002",
+   "start": "2026-12-20T12:00",
+   "room": "ASC 140"
+  },
+  {
+   "course": "COMM_O 294.001",
+   "start": "2026-12-19T15:30",
+   "room": "LIB 306"
+  },
+  {
+   "course": "COMM_O 296.001",
+   "start": "2026-12-15T08:30",
+   "room": "EME 0050"
+  },
+  {
+   "course": "COMM_O 296.002",
+   "start": "2026-12-15T08:30",
+   "room": "EME 0050"
+  },
+  {
+   "course": "COMM_O 298.001",
+   "start": "2026-12-18T08:30",
+   "room": "EME 0050"
+  },
+  {
+   "course": "COMM_O 303.001",
+   "start": "2026-12-18T12:00",
+   "room": "EME 1202"
+  },
+  {
+   "course": "COMM_O 305.001",
+   "start": "2026-12-15T15:30",
+   "room": "EME 2141"
+  },
+  {
+   "course": "COMM_O 353.001",
+   "start": "2026-12-12T19:00",
+   "room": "EME 2141"
+  },
+  {
+   "course": "COMM_O 354.001",
+   "start": "2026-12-17T12:00",
+   "room": "EME 2141"
+  },
+  {
+   "course": "COMM_O 355.001",
+   "start": "2026-12-18T19:00",
+   "room": "ART 214"
+  },
+  {
+   "course": "COMM_O 362.001",
+   "start": "2026-12-13T15:30",
+   "room": "LIB 312"
+  },
+  {
+   "course": "COMM_O 366.001",
+   "start": "2026-12-16T12:00",
+   "room": "ART 366"
+  },
+  {
+   "course": "COMM_O 370.001",
+   "start": "2026-12-21T15:30",
+   "room": "ART 366"
+  },
+  {
+   "course": "COMM_O 370.002",
+   "start": "2026-12-21T15:30",
+   "room": "ART 366"
+  },
+  {
+   "course": "COMM_O 371.001",
+   "start": "2026-12-16T08:30",
+   "room": "ASC 130"
+  },
+  {
+   "course": "COMM_O 393.001",
+   "start": "2026-12-17T19:00",
+   "room": "FIP 204"
+  },
+  {
+   "course": "COMM_O 393.002",
+   "start": "2026-12-17T19:00",
+   "room": "FIP 204"
+  },
+  {
+   "course": "COMM_O 394.001",
+   "start": "2026-12-22T15:30",
+   "room": "LIB 305"
+  },
+  {
+   "course": "COMM_O 396.001",
+   "start": "2026-12-14T08:30",
+   "room": "ART 386"
+  },
+  {
+   "course": "COMM_O 398.002",
+   "start": "2026-12-22T08:30",
+   "room": "EME 0050"
+  },
+  {
+   "course": "COMM_O 399.C_001",
+   "start": "2026-12-12T19:00",
+   "room": "FIP 139"
+  },
+  {
+   "course": "COMM_O 414.001",
+   "start": "2026-12-19T19:00",
+   "room": "EME 2181"
+  },
+  {
+   "course": "COMM_O 447.001",
+   "start": "2026-12-14T19:00",
+   "room": "LIB 303"
+  },
+  {
+   "course": "COMM_O 453.001",
+   "start": "2026-12-14T19:00",
+   "room": "EME 1121"
+  },
+  {
+   "course": "COMM_O 471.002",
+   "start": "2026-12-16T15:30",
+   "room": "EME 2111"
+  },
+  {
+   "course": "COMM_O 491.001",
+   "start": "2026-12-19T08:30",
+   "room": "FIP 204"
+  },
+  {
+   "course": "COMM_O 491.002",
+   "start": "2026-12-19T08:30",
+   "room": "FIP 204"
+  },
+  {
+   "course": "COMM_O 493.001",
+   "start": "2026-12-12T08:30",
+   "room": "SCI 337"
+  },
+  {
+   "course": "COMM_O 493.002",
+   "start": "2026-12-12T08:30",
+   "room": "SCI 337"
+  },
+  {
+   "course": "CORH_O 200.001",
+   "start": "2026-12-21T08:30",
+   "room": "EME 1202"
+  },
+  {
+   "course": "CORH_O 203.001",
+   "start": "2026-12-12T19:00",
+   "room": "LIB 317"
+  },
+  {
+   "course": "CORH_O 205.001",
+   "start": "2026-12-21T12:00",
+   "room": "FIP 121"
+  },
+  {
+   "course": "CORH_O 206.001",
+   "start": "2026-12-13T12:00",
+   "room": "FIP 121"
+  },
+  {
+   "course": "COSC_O 111.001",
+   "start": "2026-12-17T12:00",
+   "room": "GYM"
+  },
+  {
+   "course": "COSC_O 121.001",
+   "start": "2026-12-21T15:30",
+   "room": "LIB 305"
+  },
+  {
+   "course": "COSC_O 122.001",
+   "start": "2026-12-20T12:00",
+   "room": "LIB 317"
+  },
+  {
+   "course": "COSC_O 211.001",
+   "start": "2026-12-21T19:00",
+   "room": "ASC 140"
+  },
+  {
+   "course": "COSC_O 221.001",
+   "start": "2026-12-18T12:00",
+   "room": "FIP 204"
+  },
+  {
+   "course": "COSC_O 222.001",
+   "start": "2026-12-15T15:30",
+   "room": "LIB 305"
+  },
+  {
+   "course": "COSC_O 304.001",
+   "start": "2026-12-17T19:00",
+   "room": "ASC 140"
+  },
+  {
+   "course": "COSC_O 305.101",
+   "start": "2026-12-22T08:30",
+   "room": "LIB 305"
+  },
+  {
+   "course": "COSC_O 344.101",
+   "start": "2026-12-14T12:00",
+   "room": "LIB 305"
+  },
+  {
+   "course": "COSC_O 405.001",
+   "start": "2026-12-15T19:00",
+   "room": "ART 366"
+  },
+  {
+   "course": "COSC_O 421.101",
+   "start": "2026-12-12T15:30",
+   "room": "LIB 305"
+  },
+  {
+   "course": "COSC_O 505.001",
+   "start": "2026-12-15T19:00",
+   "room": "ART 366"
+  },
+  {
+   "course": "COSC_O 521.001",
+   "start": "2026-12-12T15:30",
+   "room": "LIB 305"
+  },
+  {
+   "course": "CULT_O 100.001",
+   "start": "2026-12-21T08:30",
+   "room": "ONLINE EXAM"
+  },
+  {
+   "course": "CULT_O 100.002",
+   "start": "2026-12-21T08:30",
+   "room": "ONLINE EXAM"
+  },
+  {
+   "course": "CULT_O 101.001",
+   "start": "2026-12-12T15:30",
+   "room": "ART 366"
+  },
+  {
+   "course": "CULT_O 101.002",
+   "start": "2026-12-12T15:30",
+   "room": "ART 366"
+  },
+  {
+   "course": "CULT_O 250.001",
+   "start": "2026-12-15T19:00",
+   "room": "EME 2141"
+  },
+  {
+   "course": "CULT_O 275.001",
+   "start": "2026-12-15T12:00",
+   "room": "EME 1101"
+  },
+  {
+   "course": "DATA_O 101.001",
+   "start": "2026-12-12T12:00",
+   "room": "FIP 204"
+  },
+  {
+   "course": "DATA_O 301.101",
+   "start": "2026-12-15T08:30",
+   "room": "LIB 317"
+  },
+  {
+   "course": "DATA_O 310.101",
+   "start": "2026-12-16T12:00",
+   "room": "LIB 305"
+  },
+  {
+   "course": "DATA_O 311.101",
+   "start": "2026-12-19T15:30",
+   "room": "ASC 140"
+  },
+  {
+   "course": "DATA_O 405.001",
+   "start": "2026-12-15T19:00",
+   "room": "ART 366"
+  },
+  {
+   "course": "DIHU_O 155.001",
+   "start": "2026-12-17T15:30",
+   "room": "FIP 204"
+  },
+  {
+   "course": "EAP_O 103.001",
+   "start": "2026-12-16T15:30",
+   "room": "EME 1202"
+  },
+  {
+   "course": "EAP_O 103.002",
+   "start": "2026-12-17T08:30",
+   "room": "EME 2181"
+  },
+  {
+   "course": "EAP_O 104.001",
+   "start": "2026-12-17T15:30",
+   "room": "EME 2141"
+  },
+  {
+   "course": "EAP_O 104.002",
+   "start": "2026-12-18T08:30",
+   "room": "EME 1202"
+  },
+  {
+   "course": "ECON_O 101.001",
+   "start": "2026-12-21T15:30",
+   "room": "GYM"
+  },
+  {
+   "course": "ECON_O 101.002",
+   "start": "2026-12-21T15:30",
+   "room": "GYM"
+  },
+  {
+   "course": "ECON_O 102.001",
+   "start": "2026-12-22T12:00",
+   "room": "ART 366"
+  },
+  {
+   "course": "ECON_O 204.001",
+   "start": "2026-12-14T19:00",
+   "room": "ART 376"
+  },
+  {
+   "course": "ECON_O 225.001",
+   "start": "2026-12-14T08:30",
+   "room": "LIB 317"
+  },
+  {
+   "course": "ECON_O 232.001",
+   "start": "2026-12-18T15:30",
+   "room": "EME 1202"
+  },
+  {
+   "course": "ECON_O 295.001",
+   "start": "2026-12-12T12:00",
+   "room": "ASC 140"
+  },
+  {
+   "course": "ECON_O 308.001",
+   "start": "2026-12-17T19:00",
+   "room": "EME 2141"
+  },
+  {
+   "course": "ECON_O 309.001",
+   "start": "2026-12-14T19:00",
+   "room": "ART 382"
+  },
+  {
+   "course": "ECON_O 327.001",
+   "start": "2026-12-21T19:00",
+   "room": "EME 1101"
+  },
+  {
+   "course": "ECON_O 339.001",
+   "start": "2026-12-13T12:00",
+   "room": "EME 1202"
+  },
+  {
+   "course": "ECON_O 340.001",
+   "start": "2026-12-22T08:30",
+   "room": "ASC 130"
+  },
+  {
+   "course": "ECON_O 356.001",
+   "start": "2026-12-21T08:30",
+   "room": "ART 214"
+  },
+  {
+   "course": "ECON_O 360.001",
+   "start": "2026-12-12T15:30",
+   "room": "EME 1101"
+  },
+  {
+   "course": "ECON_O 361.001",
+   "start": "2026-12-18T15:30",
+   "room": "LIB 303"
+  },
+  {
+   "course": "ECON_O 401.001",
+   "start": "2026-12-21T19:00",
+   "room": "ART 382"
+  },
+  {
+   "course": "ECON_O 402.001",
+   "start": "2026-12-19T19:00",
+   "room": "LIB 303"
+  },
+  {
+   "course": "ECON_O 427.001",
+   "start": "2026-12-14T12:00",
+   "room": "LIB 303"
+  },
+  {
+   "course": "EESC_O 101.001",
+   "start": "2026-12-13T12:00",
+   "room": "EME 0050"
+  },
+  {
+   "course": "EESC_O 111.001",
+   "start": "2026-12-22T15:30",
+   "room": "FIP 204"
+  },
+  {
+   "course": "EESC_O 200.001",
+   "start": "2026-12-21T08:30",
+   "room": "EME 2181"
+  },
+  {
+   "course": "EESC_O 212.101",
+   "start": "2026-12-15T12:00",
+   "room": "EME 2181"
+  },
+  {
+   "course": "EESC_O 222.001",
+   "start": "2026-12-14T19:00",
+   "room": "ART 386"
+  },
+  {
+   "course": "EESC_O 301.001",
+   "start": "2026-12-12T08:30",
+   "room": "LIB 306"
+  },
+  {
+   "course": "EESC_O 313.101",
+   "start": "2026-12-20T12:00",
+   "room": "ART 382"
+  },
+  {
+   "course": "EESC_O 342.001",
+   "start": "2026-12-13T12:00",
+   "room": "EME 1101"
+  },
+  {
+   "course": "EESC_O 360.001",
+   "start": "2026-12-17T12:00",
+   "room": "EME 2202"
+  },
+  {
+   "course": "EESC_O 423.001",
+   "start": "2026-12-19T15:30",
+   "room": "EME 1202"
+  },
+  {
+   "course": "EESC_O 425.001",
+   "start": "2026-12-14T15:30",
+   "room": "LIB 306"
+  },
+  {
+   "course": "ENGL_O 104.001",
+   "start": "2026-12-17T19:00",
+   "room": "LIB 306"
+  },
+  {
+   "course": "ENGL_O 112.001",
+   "start": "2026-12-19T19:00",
+   "room": "FIP 121"
+  },
+  {
+   "course": "ENGL_O 112.002",
+   "start": "2026-12-19T19:00",
+   "room": "ASC 140"
+  },
+  {
+   "course": "ENGL_O 112.003",
+   "start": "2026-12-19T19:00",
+   "room": "LIB 305"
+  },
+  {
+   "course": "ENGL_O 112.004",
+   "start": "2026-12-19T19:00",
+   "room": "ASC 140"
+  },
+  {
+   "course": "ENGL_O 112.005",
+   "start": "2026-12-19T19:00",
+   "room": "LIB 305"
+  },
+  {
+   "course": "ENGL_O 112.006",
+   "start": "2026-12-19T19:00",
+   "room": "EME 1121"
+  },
+  {
+   "course": "ENGL_O 112.008",
+   "start": "2026-12-19T19:00",
+   "room": "EME 1101"
+  },
+  {
+   "course": "ENGL_O 112.009",
+   "start": "2026-12-19T19:00",
+   "room": "ASC 140"
+  },
+  {
+   "course": "ENGL_O 112.010",
+   "start": "2026-12-19T19:00",
+   "room": "EME 2141"
+  },
+  {
+   "course": "ENGL_O 112.011",
+   "start": "2026-12-19T19:00",
+   "room": "ASC 140"
+  },
+  {
+   "course": "ENGL_O 112.012",
+   "start": "2026-12-19T19:00",
+   "room": "ONLINE EXAM"
+  },
+  {
+   "course": "ENGL_O 150.001",
+   "start": "2026-12-16T15:30",
+   "room": "FIP 204"
+  },
+  {
+   "course": "ENGL_O 150.002",
+   "start": "2026-12-16T15:30",
+   "room": "FIP 121"
+  },
+  {
+   "course": "ENGL_O 150.003",
+   "start": "2026-12-16T15:30",
+   "room": "LIB 305"
+  },
+  {
+   "course": "ENGL_O 150.004",
+   "start": "2026-12-16T15:30",
+   "room": "LIB 305"
+  },
+  {
+   "course": "ENGL_O 150.005",
+   "start": "2026-12-16T15:30",
+   "room": "FIP 204"
+  },
+  {
+   "course": "ENGL_O 151.001",
+   "start": "2026-12-17T19:00",
+   "room": "FIP 121"
+  },
+  {
+   "course": "ENGL_O 153.001",
+   "start": "2026-12-16T19:00",
+   "room": "COM 201"
+  },
+  {
+   "course": "ENGL_O 154.001",
+   "start": "2026-12-16T19:00",
+   "room": "EME 0050"
+  },
+  {
+   "course": "ENGL_O 155.001",
+   "start": "2026-12-17T15:30",
+   "room": "FIP 204"
+  },
+  {
+   "course": "ENGL_O 212.001",
+   "start": "2026-12-12T12:00",
+   "room": "ART 366"
+  },
+  {
+   "course": "ENGL_O 220.001",
+   "start": "2026-12-18T08:30",
+   "room": "EME 2141"
+  },
+  {
+   "course": "ENGL_O 220.002",
+   "start": "2026-12-17T12:00",
+   "room": "ART 214"
+  },
+  {
+   "course": "ENGL_O 234.001",
+   "start": "2026-12-15T19:00",
+   "room": "EME 2141"
+  },
+  {
+   "course": "ENGL_O 239.001",
+   "start": "2026-12-18T15:30",
+   "room": "FIP 121"
+  },
+  {
+   "course": "ENGL_O 250.001",
+   "start": "2026-12-15T12:00",
+   "room": "EME 1101"
+  },
+  {
+   "course": "ENGL_O 350.D_001",
+   "start": "2026-12-17T12:00",
+   "room": "EME 1101"
+  },
+  {
+   "course": "ENGL_O 355.C_001",
+   "start": "2026-12-21T15:30",
+   "room": "EME 1101"
+  },
+  {
+   "course": "ENGL_O 374.A_001",
+   "start": "2026-12-14T19:00",
+   "room": "ART 214"
+  },
+  {
+   "course": "ENGL_O 394.H_001",
+   "start": "2026-12-14T12:00",
+   "room": "FIP 204"
+  },
+  {
+   "course": "ENGL_O 395.J_001",
+   "start": "2026-12-14T12:00",
+   "room": "FIP 204"
+  },
+  {
+   "course": "ENGR_O 303.101",
+   "start": "2026-12-12T19:00",
+   "room": "GYM"
+  },
+  {
+   "course": "ENGR_O 310.101",
+   "start": "2026-12-18T15:30",
+   "room": "FIP 204"
+  },
+  {
+   "course": "ENGR_O 325.101",
+   "start": "2026-12-22T12:00",
+   "room": "LIB 305"
+  },
+  {
+   "course": "ENGR_O 327.101",
+   "start": "2026-12-17T08:30",
+   "room": "EME 0050"
+  },
+  {
+   "course": "ENGR_O 341.101",
+   "start": "2026-12-15T15:30",
+   "room": "LIB 317"
+  },
+  {
+   "course": "ENGR_O 342.201",
+   "start": "2026-12-19T08:30",
+   "room": "LIB 312"
+  },
+  {
+   "course": "ENGR_O 347.101",
+   "start": "2026-12-13T12:00",
+   "room": "LIB 305"
+  },
+  {
+   "course": "ENGR_O 350.201",
+   "start": "2026-12-13T12:00",
+   "room": "FIP 204"
+  },
+  {
+   "course": "ENGR_O 351.201",
+   "start": "2026-12-17T15:30",
+   "room": "ASC 140"
+  },
+  {
+   "course": "ENGR_O 353.001",
+   "start": "2026-12-22T12:00",
+   "room": "EME 0050"
+  },
+  {
+   "course": "ENGR_O 359.101",
+   "start": "2026-12-14T19:00",
+   "room": "ASC 140"
+  },
+  {
+   "course": "ENGR_O 360.101",
+   "start": "2026-12-19T12:00",
+   "room": "ASC 140"
+  },
+  {
+   "course": "ENGR_O 376.101",
+   "start": "2026-12-14T08:30",
+   "room": "COM 201"
+  },
+  {
+   "course": "ENGR_O 381.101",
+   "start": "2026-12-20T15:30",
+   "room": "FIP 204"
+  },
+  {
+   "course": "ENGR_O 387.101",
+   "start": "2026-12-15T19:00",
+   "room": "ASC 140"
+  },
+  {
+   "course": "ENGR_O 403.001",
+   "start": "2026-12-16T08:30",
+   "room": "EME 2181"
+  },
+  {
+   "course": "ENGR_O 408.001",
+   "start": "2026-12-22T08:30",
+   "room": "LIB 312"
+  },
+  {
+   "course": "ENGR_O 409.001",
+   "start": "2026-12-12T19:00",
+   "room": "GYM"
+  },
+  {
+   "course": "ENGR_O 426.101",
+   "start": "2026-12-22T08:30",
+   "room": "LIB 306"
+  },
+  {
+   "course": "ENGR_O 428.001",
+   "start": "2026-12-20T15:30",
+   "room": "LIB 306"
+  },
+  {
+   "course": "ENGR_O 432.001",
+   "start": "2026-12-14T15:30",
+   "room": "EME 1202"
+  },
+  {
+   "course": "ENGR_O 438.001",
+   "start": "2026-12-15T12:00",
+   "room": "LIB 306"
+  },
+  {
+   "course": "ENGR_O 440.101",
+   "start": "2026-12-19T15:30",
+   "room": "EME 0050"
+  },
+  {
+   "course": "ENGR_O 445.001",
+   "start": "2026-12-12T12:00",
+   "room": "EME 2141"
+  },
+  {
+   "course": "ENGR_O 447.101",
+   "start": "2026-12-17T19:00",
+   "room": "EME 0050"
+  },
+  {
+   "course": "ENGR_O 456.001",
+   "start": "2026-12-18T19:00",
+   "room": "EME 1101"
+  },
+  {
+   "course": "ENGR_O 458.201",
+   "start": "2026-12-19T19:00",
+   "room": "EME 0050"
+  },
+  {
+   "course": "ENGR_O 466.001",
+   "start": "2026-12-16T08:30",
+   "room": "ART 214"
+  },
+  {
+   "course": "ENGR_O 468.001",
+   "start": "2026-12-18T08:30",
+   "room": "ART 376"
+  },
+  {
+   "course": "ENGR_O 472.001",
+   "start": "2026-12-18T15:30",
+   "room": "LIB 306"
+  },
+  {
+   "course": "ENGR_O 473.001",
+   "start": "2026-12-15T12:00",
+   "room": "FIP 139"
+  },
+  {
+   "course": "ENGR_O 476.201",
+   "start": "2026-12-18T08:30",
+   "room": "ASC 140"
+  },
+  {
+   "course": "ENGR_O 478.001",
+   "start": "2026-12-20T15:30",
+   "room": "EME 2141"
+  },
+  {
+   "course": "ENGR_O 480.101",
+   "start": "2026-12-16T19:00",
+   "room": "FIP 204"
+  },
+  {
+   "course": "ENGR_O 481.001",
+   "start": "2026-12-22T15:30",
+   "room": "LIB 312"
+  },
+  {
+   "course": "ENGR_O 484.001",
+   "start": "2026-12-19T08:30",
+   "room": "LIB 303"
+  },
+  {
+   "course": "ENGR_O 485.201",
+   "start": "2026-12-15T08:30",
+   "room": "ART 214"
+  },
+  {
+   "course": "ENGR_O 492.101",
+   "start": "2026-12-16T15:30",
+   "room": "ASC 140"
+  },
+  {
+   "course": "ENGR_O 493.001",
+   "start": "2026-12-21T15:30",
+   "room": "ASC 130"
+  },
+  {
+   "course": "ENGR_O 495.001",
+   "start": "2026-12-19T12:00",
+   "room": "EME 1101"
+  },
+  {
+   "course": "ENGR_O 519.001",
+   "start": "2026-12-19T12:00",
+   "room": "EME 1101"
+  },
+  {
+   "course": "ENGR_O 528.001",
+   "start": "2026-12-20T15:30",
+   "room": "LIB 306"
+  },
+  {
+   "course": "ENGR_O 534.101",
+   "start": "2026-12-17T08:30",
+   "room": "ART 382"
+  },
+  {
+   "course": "ENGR_O 538.001",
+   "start": "2026-12-15T12:00",
+   "room": "LIB 306"
+  },
+  {
+   "course": "ENGR_O 568.001",
+   "start": "2026-12-18T08:30",
+   "room": "ART 376"
+  },
+  {
+   "course": "ENGR_O 572.001",
+   "start": "2026-12-18T15:30",
+   "room": "LIB 306"
+  },
+  {
+   "course": "ENGR_O 574.001",
+   "start": "2026-12-15T12:00",
+   "room": "FIP 139"
+  },
+  {
+   "course": "ENGR_O 580.101",
+   "start": "2026-12-16T19:00",
+   "room": "FIP 204"
+  },
+  {
+   "course": "ENGR_O 581.001",
+   "start": "2026-12-22T15:30",
+   "room": "LIB 312"
+  },
+  {
+   "course": "ENGR_O 582.001",
+   "start": "2026-12-16T15:30",
+   "room": "ASC 140"
+  },
+  {
+   "course": "ENGR_O 585.001",
+   "start": "2026-12-14T08:30",
+   "room": "ART 382"
+  },
+  {
+   "course": "ENGR_O 598.A_001",
+   "start": "2026-12-15T08:30",
+   "room": "ART 214"
+  },
+  {
+   "course": "ENGR_O 598.Z_001",
+   "start": "2026-12-16T12:00",
+   "room": "ART 382"
+  },
+  {
+   "course": "FREN_O 101.001",
+   "start": "2026-12-16T15:30",
+   "room": "EME 1121"
+  },
+  {
+   "course": "FREN_O 101.002",
+   "start": "2026-12-16T15:30",
+   "room": "EME 0050"
+  },
+  {
+   "course": "FREN_O 101.003",
+   "start": "2026-12-16T15:30",
+   "room": "EME 0050"
+  },
+  {
+   "course": "FREN_O 101.004",
+   "start": "2026-12-20T15:30",
+   "room": "FIP 121"
+  },
+  {
+   "course": "FREN_O 101.005",
+   "start": "2026-12-16T12:00",
+   "room": "ONLINE EXAM"
+  },
+  {
+   "course": "FREN_O 103.001",
+   "start": "2026-12-22T12:00",
+   "room": "EME 2141"
+  },
+  {
+   "course": "FREN_O 122.001",
+   "start": "2026-12-22T12:00",
+   "room": "EME 1202"
+  },
+  {
+   "course": "FREN_O 222.001",
+   "start": "2026-12-12T08:30",
+   "room": "EME 2111"
+  },
+  {
+   "course": "FREN_O 353.001",
+   "start": "2026-12-14T15:30",
+   "room": "ART 222"
+  },
+  {
+   "course": "FWSC_O 375.001",
+   "start": "2026-12-16T08:30",
+   "room": "LIB 306"
+  },
+  {
+   "course": "GEOG_O 110.001",
+   "start": "2026-12-22T15:30",
+   "room": "ONLINE EXAM"
+  },
+  {
+   "course": "GEOG_O 128.001",
+   "start": "2026-12-20T15:30",
+   "room": "ONLINE EXAM"
+  },
+  {
+   "course": "GEOG_O 128.002",
+   "start": "2026-12-20T15:30",
+   "room": "ONLINE EXAM"
+  },
+  {
+   "course": "GEOG_O 129.001",
+   "start": "2026-12-14T12:00",
+   "room": "ONLINE EXAM"
+  },
+  {
+   "course": "GEOG_O 201.001",
+   "start": "2026-12-21T12:00",
+   "room": "ONLINE EXAM"
+  },
+  {
+   "course": "GEOG_O 280.001",
+   "start": "2026-12-12T08:30",
+   "room": "ASC 165"
+  },
+  {
+   "course": "GEOG_O 295.L01",
+   "start": "2026-12-17T08:30",
+   "room": "EME 2111"
+  },
+  {
+   "course": "GEOG_O 352.001",
+   "start": "2026-12-22T08:30",
+   "room": "EME 1202"
+  },
+  {
+   "course": "GISC_O 380.001",
+   "start": "2026-12-18T19:00",
+   "room": "ART 366"
+  },
+  {
+   "course": "GWST_O 100.001",
+   "start": "2026-12-21T08:30",
+   "room": "ASC 140"
+  },
+  {
+   "course": "GWST_O 215.001",
+   "start": "2026-12-19T12:00",
+   "room": "ART 214"
+  },
+  {
+   "course": "HES_O 100.001",
+   "start": "2026-12-19T15:30",
+   "room": "GYM"
+  },
+  {
+   "course": "HES_O 101.001",
+   "start": "2026-12-17T15:30",
+   "room": "GYM"
+  },
+  {
+   "course": "HES_O 130.001",
+   "start": "2026-12-15T12:00",
+   "room": "COM 201"
+  },
+  {
+   "course": "HES_O 201.001",
+   "start": "2026-12-20T15:30",
+   "room": "COM 201"
+  },
+  {
+   "course": "HES_O 202.001",
+   "start": "2026-12-17T19:00",
+   "room": "COM 201"
+  },
+  {
+   "course": "HES_O 240.001",
+   "start": "2026-12-16T12:00",
+   "room": "COM 201"
+  },
+  {
+   "course": "HES_O 305.001",
+   "start": "2026-12-15T15:30",
+   "room": "FIP 204"
+  },
+  {
+   "course": "HES_O 320.001",
+   "start": "2026-12-18T12:00",
+   "room": "ASC 140"
+  },
+  {
+   "course": "HES_O 340.001",
+   "start": "2026-12-22T15:30",
+   "room": "ASC 140"
+  },
+  {
+   "course": "HES_O 356.001",
+   "start": "2026-12-18T19:00",
+   "room": "LIB 303"
+  },
+  {
+   "course": "HES_O 380.001",
+   "start": "2026-12-19T08:30",
+   "room": "ASC 130"
+  },
+  {
+   "course": "HES_O 383.001",
+   "start": "2026-12-16T19:00",
+   "room": "LIB 305"
+  },
+  {
+   "course": "HES_O 453.001",
+   "start": "2026-12-17T15:30",
+   "room": "EME 2202"
+  },
+  {
+   "course": "HES_O 454.001",
+   "start": "2026-12-14T08:30",
+   "room": "EME 2202"
+  },
+  {
+   "course": "HES_O 455.001",
+   "start": "2026-12-19T12:00",
+   "room": "EME 2202"
+  },
+  {
+   "course": "HES_O 480.001",
+   "start": "2026-12-13T15:30",
+   "room": "LIB 317"
+  },
+  {
+   "course": "HES_O 486.001",
+   "start": "2026-12-16T08:30",
+   "room": "EME 1202"
+  },
+  {
+   "course": "HES_O 488.001",
+   "start": "2026-12-21T15:30",
+   "room": "ART 376"
+  },
+  {
+   "course": "HINT_O 110.001",
+   "start": "2026-12-15T15:30",
+   "room": "COM 201"
+  },
+  {
+   "course": "HINT_O 231.001",
+   "start": "2026-12-22T08:30",
+   "room": "COM 201"
+  },
+  {
+   "course": "HINT_O 231.002",
+   "start": "2026-12-22T08:30",
+   "room": "COM 201"
+  },
+  {
+   "course": "HINT_O 331.001",
+   "start": "2026-12-14T15:30",
+   "room": "EME 0050"
+  },
+  {
+   "course": "HIST_O 106.001",
+   "start": "2026-12-19T19:00",
+   "room": "ASC 130"
+  },
+  {
+   "course": "HIST_O 115.001",
+   "start": "2026-12-12T19:00",
+   "room": "EME 0050"
+  },
+  {
+   "course": "HIST_O 116.101",
+   "start": "2026-12-17T19:00",
+   "room": "LIB 312"
+  },
+  {
+   "course": "HIST_O 145.001",
+   "start": "2026-12-19T08:30",
+   "room": "LIB 305"
+  },
+  {
+   "course": "HIST_O 211.001",
+   "start": "2026-12-21T15:30",
+   "room": "EME 1202"
+  },
+  {
+   "course": "HIST_O 220.001",
+   "start": "2026-12-12T12:00",
+   "room": "FIP 121"
+  },
+  {
+   "course": "HIST_O 313.001",
+   "start": "2026-12-13T12:00",
+   "room": "ART 114"
+  },
+  {
+   "course": "HIST_O 327.001",
+   "start": "2026-12-14T15:30",
+   "room": "EME 2111"
+  },
+  {
+   "course": "HIST_O 334.001",
+   "start": "2026-12-16T12:00",
+   "room": "LIB 306"
+  },
+  {
+   "course": "HIST_O 382.B_001",
+   "start": "2026-12-14T08:30",
+   "room": "EME 2141"
+  },
+  {
+   "course": "HIST_O 420.001",
+   "start": "2026-12-18T19:00",
+   "room": "EME 1202"
+  },
+  {
+   "course": "HIST_O 468.001",
+   "start": "2026-12-19T12:00",
+   "room": "ART 382"
+  },
+  {
+   "course": "INDG_O 100.001",
+   "start": "2026-12-22T15:30",
+   "room": "ONLINE EXAM"
+  },
+  {
+   "course": "INDG_O 100.002",
+   "start": "2026-12-18T08:30",
+   "room": "EME 1101"
+  },
+  {
+   "course": "INDG_O 100.003",
+   "start": "2026-12-19T12:00",
+   "room": "ONLINE EXAM"
+  },
+  {
+   "course": "INDG_O 102.001",
+   "start": "2026-12-22T12:00",
+   "room": "ASC 140"
+  },
+  {
+   "course": "INDG_O 104.001",
+   "start": "2026-12-17T12:00",
+   "room": "EME 1121"
+  },
+  {
+   "course": "INDG_O 203.001",
+   "start": "2026-12-19T19:00",
+   "room": "EME 1202"
+  },
+  {
+   "course": "JPST_O 100.001",
+   "start": "2026-12-20T15:30",
+   "room": "LIB 317"
+  },
+  {
+   "course": "JPST_O 100.002",
+   "start": "2026-12-20T15:30",
+   "room": "LIB 317"
+  },
+  {
+   "course": "KORN_O 100.001",
+   "start": "2026-12-17T08:30",
+   "room": "LIB 306"
+  },
+  {
+   "course": "MANF_O 377.001",
+   "start": "2026-12-21T12:00",
+   "room": "COM 201"
+  },
+  {
+   "course": "MANF_O 455.001",
+   "start": "2026-12-12T08:30",
+   "room": "EME 2202"
+  },
+  {
+   "course": "MANF_O 460.001",
+   "start": "2026-12-13T15:30",
+   "room": "ART 214"
+  },
+  {
+   "course": "MANF_O 470.001",
+   "start": "2026-12-12T19:00",
+   "room": "GYM"
+  },
+  {
+   "course": "MANF_O 560.001",
+   "start": "2026-12-13T15:30",
+   "room": "ART 214"
+  },
+  {
+   "course": "MATH_O 100.001",
+   "start": "2026-12-15T19:00",
+   "room": "GYM"
+  },
+  {
+   "course": "MATH_O 100.002",
+   "start": "2026-12-15T19:00",
+   "room": "EME 0050"
+  },
+  {
+   "course": "MATH_O 100.002",
+   "start": "2026-12-15T19:00",
+   "room": "GYM"
+  },
+  {
+   "course": "MATH_O 100.003",
+   "start": "2026-12-15T19:00",
+   "room": "COM 201"
+  },
+  {
+   "course": "MATH_O 101.001",
+   "start": "2026-12-15T12:00",
+   "room": "FIP 204"
+  },
+  {
+   "course": "MATH_O 116.001",
+   "start": "2026-12-17T12:00",
+   "room": "GYM"
+  },
+  {
+   "course": "MATH_O 125.001",
+   "start": "2026-12-13T15:30",
+   "room": "FIP 204"
+  },
+  {
+   "course": "MATH_O 200.001",
+   "start": "2026-12-19T19:00",
+   "room": "FIP 204"
+  },
+  {
+   "course": "MATH_O 220.001",
+   "start": "2026-12-15T12:00",
+   "room": "LIB 305"
+  },
+  {
+   "course": "MATH_O 221.001",
+   "start": "2026-12-12T08:30",
+   "room": "ASC 140"
+  },
+  {
+   "course": "MATH_O 307.101",
+   "start": "2026-12-13T15:30",
+   "room": "ART 114"
+  },
+  {
+   "course": "MATH_O 311.001",
+   "start": "2026-12-15T08:30",
+   "room": "LIB 306"
+  },
+  {
+   "course": "MATH_O 319.001",
+   "start": "2026-12-18T12:00",
+   "room": "ART 214"
+  },
+  {
+   "course": "MATH_O 327.001",
+   "start": "2026-12-12T08:30",
+   "room": "EME 1101"
+  },
+  {
+   "course": "MATH_O 409.001",
+   "start": "2026-12-18T12:00",
+   "room": "ART 382"
+  },
+  {
+   "course": "MATH_O 461.101",
+   "start": "2026-12-20T12:00",
+   "room": "EME 2202"
+  },
+  {
+   "course": "MATH_O 563.101",
+   "start": "2026-12-20T12:00",
+   "room": "EME 2202"
+  },
+  {
+   "course": "MGMT_O 201.001",
+   "start": "2026-12-20T12:00",
+   "room": "ASC 140"
+  },
+  {
+   "course": "MGMT_O 201.002",
+   "start": "2026-12-20T12:00",
+   "room": "ASC 140"
+  },
+  {
+   "course": "MGMT_O 202.001",
+   "start": "2026-12-19T15:30",
+   "room": "LIB 306"
+  },
+  {
+   "course": "MGMT_O 220.001",
+   "start": "2026-12-15T08:30",
+   "room": "EME 0050"
+  },
+  {
+   "course": "MGMT_O 220.002",
+   "start": "2026-12-15T08:30",
+   "room": "EME 0050"
+  },
+  {
+   "course": "MGMT_O 250.001",
+   "start": "2026-12-16T19:00",
+   "room": "ASC 140"
+  },
+  {
+   "course": "MGMT_O 250.002",
+   "start": "2026-12-16T19:00",
+   "room": "ASC 140"
+  },
+  {
+   "course": "MGMT_O 310.001",
+   "start": "2026-12-18T08:30",
+   "room": "EME 0050"
+  },
+  {
+   "course": "MGMT_O 355.001",
+   "start": "2026-12-21T19:00",
+   "room": "EME 0050"
+  },
+  {
+   "course": "MGMT_O 380.001",
+   "start": "2026-12-22T15:30",
+   "room": "LIB 305"
+  },
+  {
+   "course": "NRSG_O 111.001",
+   "start": "2026-12-20T12:00",
+   "room": "COM 201"
+  },
+  {
+   "course": "NRSG_O 111.002",
+   "start": "2026-12-20T12:00",
+   "room": "COM 201"
+  },
+  {
+   "course": "NRSG_O 115.001",
+   "start": "2026-12-18T08:30",
+   "room": "COM 201"
+  },
+  {
+   "course": "NRSG_O 115.002",
+   "start": "2026-12-18T08:30",
+   "room": "COM 201"
+  },
+  {
+   "course": "NRSG_O 201.001",
+   "start": "2026-12-12T12:00",
+   "room": "COM 201"
+  },
+  {
+   "course": "NRSG_O 201.002",
+   "start": "2026-12-12T12:00",
+   "room": "COM 201"
+  },
+  {
+   "course": "NRSG_O 201.003",
+   "start": "2026-12-12T12:00",
+   "room": "COM 201"
+  },
+  {
+   "course": "NRSG_O 201.004",
+   "start": "2026-12-12T12:00",
+   "room": "COM 201"
+  },
+  {
+   "course": "NRSG_O 210.001",
+   "start": "2026-12-18T15:30",
+   "room": "COM 201"
+  },
+  {
+   "course": "NRSG_O 210.002",
+   "start": "2026-12-18T15:30",
+   "room": "COM 201"
+  },
+  {
+   "course": "NRSG_O 226.001",
+   "start": "2026-12-16T12:00",
+   "room": "FIP 204"
+  },
+  {
+   "course": "NRSG_O 226.002",
+   "start": "2026-12-17T12:00",
+   "room": "ASC 140"
+  },
+  {
+   "course": "NRSG_O 228.001",
+   "start": "2026-12-20T15:30",
+   "room": "ASC 140"
+  },
+  {
+   "course": "NRSG_O 229.001",
+   "start": "2026-12-14T08:30",
+   "room": "FIP 204"
+  },
+  {
+   "course": "NRSG_O 301.001",
+   "start": "2026-12-12T12:00",
+   "room": "EME 0050"
+  },
+  {
+   "course": "NRSG_O 302.001",
+   "start": "2026-12-19T08:30",
+   "room": "LIB 317"
+  },
+  {
+   "course": "NRSG_O 326.001",
+   "start": "2026-12-16T08:30",
+   "room": "EME 0050"
+  },
+  {
+   "course": "NRSG_O 327.001",
+   "start": "2026-12-12T15:30",
+   "room": "LIB 317"
+  },
+  {
+   "course": "NRSG_O 328.001",
+   "start": "2026-12-21T15:30",
+   "room": "LIB 317"
+  },
+  {
+   "course": "NRSG_O 328.002",
+   "start": "2026-12-21T15:30",
+   "room": "LIB 317"
+  },
+  {
+   "course": "NRSG_O 329.001",
+   "start": "2026-12-17T15:30",
+   "room": "EME 0050"
+  },
+  {
+   "course": "NRSG_O 329.002",
+   "start": "2026-12-17T15:30",
+   "room": "EME 0050"
+  },
+  {
+   "course": "NRSG_O 423.001",
+   "start": "2026-12-14T08:30",
+   "room": "ART 214"
+  },
+  {
+   "course": "PHIL_O 111.001",
+   "start": "2026-12-17T08:30",
+   "room": "LIB 305"
+  },
+  {
+   "course": "PHIL_O 111.002",
+   "start": "2026-12-15T15:30",
+   "room": "EME 0050"
+  },
+  {
+   "course": "PHIL_O 120.001",
+   "start": "2026-12-20T12:00",
+   "room": "LIB 305"
+  },
+  {
+   "course": "PHIL_O 120.002",
+   "start": "2026-12-19T12:00",
+   "room": "LIB 317"
+  },
+  {
+   "course": "PHIL_O 210.001",
+   "start": "2026-12-18T08:30",
+   "room": "ASC 130"
+  },
+  {
+   "course": "PHIL_O 235.001",
+   "start": "2026-12-19T19:00",
+   "room": "ASC 165"
+  },
+  {
+   "course": "PHIL_O 250.001",
+   "start": "2026-12-16T15:30",
+   "room": "EME 1101"
+  },
+  {
+   "course": "PHIL_O 309.001",
+   "start": "2026-12-14T15:30",
+   "room": "EME 1101"
+  },
+  {
+   "course": "PHIL_O 314.001",
+   "start": "2026-12-15T15:30",
+   "room": "EME 2181"
+  },
+  {
+   "course": "PHIL_O 331.001",
+   "start": "2026-12-19T08:30",
+   "room": "EME 0050"
+  },
+  {
+   "course": "PHIL_O 338.001",
+   "start": "2026-12-20T15:30",
+   "room": "ART 214"
+  },
+  {
+   "course": "PHIL_O 419.001",
+   "start": "2026-12-12T15:30",
+   "room": "ART 214"
+  },
+  {
+   "course": "PHIL_O 425.001",
+   "start": "2026-12-21T19:00",
+   "room": "EME 1121"
+  },
+  {
+   "course": "PHIL_O 435.001",
+   "start": "2026-12-17T19:00",
+   "room": "EME 1121"
+  },
+  {
+   "course": "PHIL_O 460.001",
+   "start": "2026-12-14T15:30",
+   "room": "EME 2202"
+  },
+  {
+   "course": "PHYS_O 111.001",
+   "start": "2026-12-13T15:30",
+   "room": "COM 201"
+  },
+  {
+   "course": "PHYS_O 112.001",
+   "start": "2026-12-13T12:00",
+   "room": "COM 201"
+  },
+  {
+   "course": "PHYS_O 215.101",
+   "start": "2026-12-12T15:30",
+   "room": "EME 1202"
+  },
+  {
+   "course": "PHYS_O 231.001",
+   "start": "2026-12-17T19:00",
+   "room": "EME 2181"
+  },
+  {
+   "course": "PHYS_O 301.001",
+   "start": "2026-12-21T08:30",
+   "room": "LIB 306"
+  },
+  {
+   "course": "PHYS_O 304.001",
+   "start": "2026-12-21T15:30",
+   "room": "LIB 306"
+  },
+  {
+   "course": "PHYS_O 403.001",
+   "start": "2026-12-16T15:30",
+   "room": "LIB 306"
+  },
+  {
+   "course": "PHYS_O 418.001",
+   "start": "2026-12-13T15:30",
+   "room": "ART 382"
+  },
+  {
+   "course": "POLI_O 201.001",
+   "start": "2026-12-13T15:30",
+   "room": "EME 1101"
+  },
+  {
+   "course": "POLI_O 203.001",
+   "start": "2026-12-18T12:00",
+   "room": "LIB 305"
+  },
+  {
+   "course": "POLI_O 205.001",
+   "start": "2026-12-22T08:30",
+   "room": "ONLINE EXAM"
+  },
+  {
+   "course": "POLI_O 250.001",
+   "start": "2026-12-16T08:30",
+   "room": "ART 366"
+  },
+  {
+   "course": "POLI_O 270.001",
+   "start": "2026-12-15T08:30",
+   "room": "ASC 130"
+  },
+  {
+   "course": "POLI_O 314.001",
+   "start": "2026-12-22T12:00",
+   "room": "ART 214"
+  },
+  {
+   "course": "POLI_O 322.001",
+   "start": "2026-12-16T12:00",
+   "room": "EME 1101"
+  },
+  {
+   "course": "POLI_O 332.001",
+   "start": "2026-12-12T08:30",
+   "room": "EME 2181"
+  },
+  {
+   "course": "POLI_O 354.001",
+   "start": "2026-12-13T12:00",
+   "room": "EME 1121"
+  },
+  {
+   "course": "POLI_O 367.001",
+   "start": "2026-12-14T15:30",
+   "room": "EME 2181"
+  },
+  {
+   "course": "POLI_O 405.A_001",
+   "start": "2026-12-16T19:00",
+   "room": "ASC 165"
+  },
+  {
+   "course": "POLI_O 454.B_001",
+   "start": "2026-12-21T15:30",
+   "room": "LIB 303"
+  },
+  {
+   "course": "PSYO_O 111.001",
+   "start": "2026-12-18T15:30",
+   "room": "GYM"
+  },
+  {
+   "course": "PSYO_O 111.002",
+   "start": "2026-12-18T15:30",
+   "room": "GYM"
+  },
+  {
+   "course": "PSYO_O 111.003",
+   "start": "2026-12-14T08:30",
+   "room": "GYM"
+  },
+  {
+   "course": "PSYO_O 121.001",
+   "start": "2026-12-18T19:00",
+   "room": "ART 376"
+  },
+  {
+   "course": "PSYO_O 219.001",
+   "start": "2026-12-21T19:00",
+   "room": "COM 201"
+  },
+  {
+   "course": "PSYO_O 252.001",
+   "start": "2026-12-12T19:00",
+   "room": "COM 201"
+  },
+  {
+   "course": "PSYO_O 270.001",
+   "start": "2026-12-14T08:30",
+   "room": "GYM"
+  },
+  {
+   "course": "PSYO_O 310.001",
+   "start": "2026-12-12T15:30",
+   "room": "COM 201"
+  },
+  {
+   "course": "PSYO_O 313.001",
+   "start": "2026-12-16T12:00",
+   "room": "EME 0050"
+  },
+  {
+   "course": "PSYO_O 315.001",
+   "start": "2026-12-15T08:30",
+   "room": "ASC 140"
+  },
+  {
+   "course": "PSYO_O 317.101",
+   "start": "2026-12-20T12:00",
+   "room": "ONLINE EXAM"
+  },
+  {
+   "course": "PSYO_O 343.001",
+   "start": "2026-12-18T15:30",
+   "room": "ASC 140"
+  },
+  {
+   "course": "PSYO_O 348.001",
+   "start": "2026-12-22T15:30",
+   "room": "COM 201"
+  },
+  {
+   "course": "PSYO_O 353.001",
+   "start": "2026-12-19T15:30",
+   "room": "COM 201"
+  },
+  {
+   "course": "PSYO_O 355.001",
+   "start": "2026-12-17T08:30",
+   "room": "COM 201"
+  },
+  {
+   "course": "PSYO_O 355.001",
+   "start": "2026-12-17T08:30",
+   "room": "EME 1101"
+  },
+  {
+   "course": "PSYO_O 380.Y_002",
+   "start": "2026-12-12T08:30",
+   "room": "EME 0050"
+  },
+  {
+   "course": "PSYO_O 507.001",
+   "start": "2026-12-19T15:30",
+   "room": "ART 382"
+  },
+  {
+   "course": "SOCI_O 111.001",
+   "start": "2026-12-14T15:30",
+   "room": "ONLINE EXAM"
+  },
+  {
+   "course": "SOCI_O 111.002",
+   "start": "2026-12-14T15:30",
+   "room": "COM 201"
+  },
+  {
+   "course": "SOCI_O 212.001",
+   "start": "2026-12-22T15:30",
+   "room": "ART 366"
+  },
+  {
+   "course": "SOCI_O 246.001",
+   "start": "2026-12-14T15:30",
+   "room": "ASC 140"
+  },
+  {
+   "course": "SOCI_O 374.001",
+   "start": "2026-12-15T19:00",
+   "room": "FIP 204"
+  },
+  {
+   "course": "SOCI_O 415.001",
+   "start": "2026-12-17T15:30",
+   "room": "EME 2181"
+  },
+  {
+   "course": "SOCI_O 496.E_001",
+   "start": "2026-12-19T08:30",
+   "room": "EME 2202"
+  },
+  {
+   "course": "STAT_O 121.101",
+   "start": "2026-12-12T19:00",
+   "room": "ASC 140"
+  },
+  {
+   "course": "STAT_O 124.001",
+   "start": "2026-12-12T08:30",
+   "room": "COM 201"
+  },
+  {
+   "course": "STAT_O 203.001",
+   "start": "2026-12-18T08:30",
+   "room": "ART 366"
+  },
+  {
+   "course": "STAT_O 303.001",
+   "start": "2026-12-22T08:30",
+   "room": "ART 366"
+  },
+  {
+   "course": "SUST_O 100.001",
+   "start": "2026-12-16T15:30",
+   "room": "ART 366"
+  },
+  {
+   "course": "SUST_O 200.001",
+   "start": "2026-12-18T12:00",
+   "room": "LIB 306"
+  },
+  {
+   "course": "SUST_O 201.001",
+   "start": "2026-12-21T12:00",
+   "room": "ONLINE EXAM"
+  },
+  {
+   "course": "WRLD_O 150.003",
+   "start": "2026-12-12T08:30",
+   "room": "EME 1202"
+  },
+  {
+   "course": "WRLD_O 351.001",
+   "start": "2026-12-22T15:30",
+   "room": "ART 114"
+  }
+ ]
+}
