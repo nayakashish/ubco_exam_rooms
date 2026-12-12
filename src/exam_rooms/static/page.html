@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free exam rooms</title>
+<link rel="icon" href="data:,">
+<style>/*STYLE*/</style>
+</head>
+<body>
+<noscript>This page needs JavaScript. If you opened it as a file on your phone, open it in your browser instead of a preview.</noscript>
+<div id="pin" hidden></div>
+<header>
+  <h1>Where can I study?</h1>
+  <p id="checked"></p>
+</header>
+
+<main>
+  <div class="finder">
+    <section class="controls" aria-label="When and where">
+      <div id="days" class="days" role="group" aria-label="Day"></div>
+      <div class="time">
+        <label for="time">Arriving at</label>
+        <output id="time-text" for="time"></output>
+        <button id="now" type="button">Now</button>
+        <input id="time" type="range" step="15">
+      </div>
+      <div class="field">
+        <span id="stay-label">I need it for</span>
+        <div id="stay" class="chips" role="group" aria-labelledby="stay-label"></div>
+        <label id="leave-field" hidden>Leaving at <select id="leave"></select></label>
+      </div>
+      <div class="field">
+        <span id="building-label">Building</span>
+        <div id="buildings" class="chips" role="group" aria-labelledby="building-label"></div>
+      </div>
+    </section>
+
+    <section class="my-exams" aria-labelledby="my-exams-title">
+      <h2 id="my-exams-title">My exams</h2>
+      <p class="hint">Add a course to find a room before its exam. Saved only in this browser.</p>
+      <input id="course" type="search" placeholder="Course, such as COSC 111" aria-label="Find a course" autocomplete="off">
+      <div id="matches"></div>
+      <div id="my-exams"></div>
+    </section>
+  </div>
+
+  <section class="results" aria-labelledby="count">
+    <h2 id="count" aria-live="polite"></h2>
+    <p class="caution">No final is scheduled in these rooms. They may be locked or booked, and buildings may close early.</p>
+    <div id="notice"></div>
+    <div id="list"></div>
+    <div id="hidden-rooms"></div>
+  </section>
+
+  <details id="timeline-box" class="timeline">
+    <summary>Whole day, every room</summary>
+    <div class="legend">
+      <span><i class="free"></i>Free</span><span><i class="clearing"></i>Clearing out</span><span><i class="exam"></i>Exam</span>
+      <span class="hint">Select a spot to move the arrival time.</span>
+    </div>
+    <div class="scroll"><div id="timeline"></div></div>
+  </details>
+</main>
+
+<dialog id="room" aria-labelledby="room-title"></dialog>
+<div id="toast" role="status"></div>
+
+<script>const DATA = /*DATA*/;</script>
+<script>/*LOGIC*/</script>
+<script>/*PAGE*/</script>
+</body>
+</html>

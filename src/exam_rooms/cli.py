@@ -2,11 +2,10 @@
 
 import argparse
 import sys
-import webbrowser
 from datetime import date, datetime, timedelta
 
-from exam_rooms import charts, scrape
-from exam_rooms.schedule import DAY_END, DAY_START, DEFAULT_BUFFER, NOT_STUDY_ROOMS, Schedule
+from exam_rooms import scrape
+from exam_rooms.schedule import DAY_END, DAY_START, DEFAULT_BUFFER, Schedule
 from exam_rooms.when import format_day, format_length, format_time, parse_day, parse_time
 
 STALE_AFTER = timedelta(days=2)
@@ -35,9 +34,11 @@ def build_parser() -> argparse.ArgumentParser:
     room = commands.add_parser("room", help="show when one room is free, for every exam day")
     room.add_argument("name", nargs="+", help="such as LIB 305")
 
-    chart = commands.add_parser("charts", help="write the charts page")
-    chart.add_argument("--open", action="store_true", help="open it in the browser")
+    serve = commands.add_parser("serve", help="run the interactive page")
+    serve.add_argument("--host", default="127.0.0.1", help="0.0.0.0 lets other devices on the network connect")
+    serve.add_argument("--port", type=int, default=8000)
 
+    commands.add_parser("charts", help="write the image charts and an offline copy of the page")
     commands.add_parser("update", help="download the latest exam schedule and rebuild the charts")
     return parser
 
@@ -50,7 +51,7 @@ def show_free(schedule: Schedule, at: datetime, stay: timedelta, building: str |
         )
     if not DAY_START <= at.time() < DAY_END:
         raise ValueError(f"Pick a time from {DAY_START:%H:%M} up to {DAY_END:%H:%M}.")
-    rooms = [r for r in schedule.rooms if r not in NOT_STUDY_ROOMS]
+    rooms = [r for r in schedule.rooms if r in schedule.study_rooms]
     if building:
         rooms = [r for r in rooms if r.split()[0] == building.upper()]
         if not rooms:
@@ -91,6 +92,23 @@ def ask_when(now: datetime) -> datetime:
     return datetime.combine(day, ask("Time (now, 2pm, 14:30) [now]: ", lambda text: parse_time(text, now.time())))
 
 
+def write_charts(schedule: Schedule, data: dict) -> None:
+    from exam_rooms import images, page
+
+    paths = images.write_images(schedule)
+    print(f"Images: {paths[0].parent} ({len(paths)} PNG files)")
+    print(f"Offline page: {page.write_page(page.page_data(schedule, data))}")
+
+
+def serve(args: argparse.Namespace) -> None:
+    import uvicorn
+
+    from exam_rooms.server import create_app
+
+    print(f"Open http://localhost:{args.port} in your browser. Press Ctrl+C to stop.")
+    uvicorn.run(create_app(timedelta(minutes=args.buffer)), host=args.host, port=args.port, log_level="warning")
+
+
 def show_footer(data: dict, now: datetime) -> None:
     fetched = datetime.fromisoformat(data["fetched_at"])
     print(f"\nSchedule checked {format_day(fetched.date())}. Other bookings and building hours are not included.")
@@ -104,13 +122,12 @@ def run(args: argparse.Namespace, now: datetime) -> None:
     data = scrape.update() if args.command == "update" else scrape.load()
     schedule = Schedule(data["exams"], timedelta(minutes=args.buffer))
 
-    if args.command == "update":
-        print(f"Saved {len(data['exams'])} exams. Charts: {charts.write_page(schedule, data)}")
-    elif args.command == "charts":
-        path = charts.write_page(schedule, data)
-        print(f"Charts: {path}")
-        if args.open:
-            webbrowser.open(path.as_uri())
+    if args.command == "serve":
+        serve(args)
+    elif args.command in ("charts", "update"):
+        if args.command == "update":
+            print(f"Saved {len(data['exams'])} exams.")
+        write_charts(schedule, data)
     elif args.command == "room":
         show_room(schedule, " ".join(args.name))
         show_footer(data, now)

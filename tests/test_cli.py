@@ -1,6 +1,6 @@
 import pytest
 
-from exam_rooms import charts, cli, scrape
+from exam_rooms import cli, images, page, scrape
 
 DATA = {
     "title": "Finals", "source": "https://example.com", "fetched_at": "2026-12-12T09:00",
@@ -53,9 +53,10 @@ def test_errors_are_readable(capsys, argv, message):
     assert message in capsys.readouterr().err
 
 
-def test_charts_page(tmp_path):
-    path = charts.write_page(cli.Schedule(DATA["exams"]), DATA, tmp_path / "rooms.html")
-    page = path.read_text()
-    assert "LIB 305 free 8:00 AM–11:40 AM" in page
-    assert "B &lt;2&gt;" in page
-    assert "{{" not in page
+def test_charts_writes_files_and_says_where(capsys, tmp_path, monkeypatch):
+    monkeypatch.setattr(images.write_images, "__defaults__", (tmp_path,))
+    monkeypatch.setattr(page.write_page, "__defaults__", (tmp_path / "rooms.html",))
+    assert cli.main(["charts"]) == 0
+    assert sorted(path.name for path in tmp_path.iterdir()) == ["2026-12-14.png", "overview.png", "rooms.html"]
+    out = capsys.readouterr().out
+    assert str(tmp_path) in out and "rooms.html" in out
