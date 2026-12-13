@@ -4,6 +4,9 @@ Find rooms to study in on campus during UBC Okanagan finals. It reads the
 [official exam schedule](https://students.ok.ubc.ca/courses-money-enrolment/exams/exam-schedule/)
 and works out when each exam room is empty.
 
+The app doesn't guarantee availability as rooms may be booked outside of the exam schedule page or closed for other reasons.
+Currently built for W26T1 and untested if the `check again` button works with newly posted exam schedules.
+
 ## Setup
 
 ```sh
@@ -27,7 +30,7 @@ This runs a small FastAPI server and prints the address, normally <http://localh
 - Star the rooms you like and hide the ones that are locked. Choices stay in your browser.
 
 **On a phone:** send yourself `charts/rooms.html`. It is the same page with the schedule built in, and needs no
-server. Open it in your phone's browser, since a file preview may not run it. On a shared network, `exam-rooms serve --host 0.0.0.0` also lets other devices reach your laptop,
+server. Open it in your phone's browser, since a file preview may not run it. On a shared network (like tailscale), `exam-rooms serve --host 0.0.0.0` also lets other devices reach your laptop,
 but campus Wi-Fi may block that.
 
 ## The command line
