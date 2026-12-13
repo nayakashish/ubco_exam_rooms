@@ -4,6 +4,14 @@ Find rooms to study in on campus during UBC Okanagan finals. It reads the
 [official exam schedule](https://students.ok.ubc.ca/courses-money-enrolment/exams/exam-schedule/)
 and works out when each exam room is empty.
 
+<p align="center">
+  <img src="screenshots/dashboard.png" width="100%" alt="The page showing five library rooms free this afternoon, with when to leave each one">
+</p>
+<p align="center">
+  <img src="screenshots/dashboard_filtered.png" width="54%" alt="Results for one building on Monday at 11 AM, with a note that an exam just ended">
+  <img src="screenshots/whole_day.png" width="43.6%" alt="Timeline of every room for a whole day, showing free, clearing out and exam times">
+</p>
+
 The app doesn't guarantee availability as rooms may be booked outside of the exam schedule page or closed for other reasons.
 Currently built for W26T1 and untested if the `check again` button works with newly posted exam schedules.
 
