@@ -29,7 +29,7 @@ pip install -e '.[dev]'
 exam-rooms serve
 ```
 
-This runs a small FastAPI server and prints the address, normally <http://localhost:8000>. Open it yourself; nothing opens on its own.
+This runs a small FastAPI server and prints the address, normally <http://localhost:8000>. Open it yourself; nothing opens on its own. To use a different port, pass `--port`, e.g. `exam-rooms serve --port 9000`.
 
 - Pick a day, an arrival time, how long you need, and a building.
 - Each room shows when you have to leave, and another room to try if it is locked.
